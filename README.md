@@ -2,14 +2,14 @@
 
 ### Network Scanning & Security Auditing Tool
 
-**skidnet** is a network scanning and security auditing utility written in Go, designed to assist with network service discovery, port enumeration, and authorized authentication security assessments.
+**skidnet** is a network scanning and security auditing utility written in Go, designed to assist with network service discovery, port enumeration, and authentication security assessments.
 
-The project aims to provide a lightweight and extensible environment for security research, network administration, and controlled penetration testing.
+The project aims to provide a lightweight and extensible environment for security research, network administration, and penetration testing.
 
 **Project:** skidnet  
 **Language:** Go  
 **Category:** Network Security / Security Auditing  
-**License:** MIT (if applicable)
+**License:** GPLv3
 
 ---
 
@@ -17,18 +17,18 @@ The project aims to provide a lightweight and extensible environment for securit
 
 ### Español
 
-- **Escaneo de puertos:** Identificación de puertos TCP accesibles en los objetivos autorizados.
+- **Escaneo de puertos:** Identificación de puertos TCP accesibles.
 - **Enumeración de servicios:** Recopilación de información sobre los servicios de red detectados.
-- **Auditoría de seguridad:** Evaluación de configuraciones y mecanismos de autenticación en entornos controlados.
+- **Auditoría de seguridad:** Evaluación de configuraciones y mecanismos de autenticación.
 - **Implementación en Go:** Código compilado como binario independiente, con dependencias gestionadas mediante Go Modules.
 - **Diseño ligero:** Orientado a ofrecer una herramienta sencilla de utilizar y ampliar.
 - **Uso multiplataforma:** Posibilidad de compilar para diferentes sistemas operativos y arquitecturas compatibles con Go.
 
 ### English
 
-- **Port Scanning:** Identification of accessible TCP ports on authorized targets.
+- **Port Scanning:** Identification of accessible TCP ports.
 - **Service Enumeration:** Collection of information about detected network services.
-- **Security Auditing:** Assessment of authentication mechanisms and configurations in controlled environments.
+- **Security Auditing:** Assessment of authentication mechanisms and configurations.
 - **Go Implementation:** Compiled executable with dependency management through Go Modules.
 - **Lightweight Architecture:** Designed to be straightforward to operate and extend.
 - **Cross-Platform Support:** Can be compiled for different operating systems and architectures supported by Go.
@@ -41,14 +41,14 @@ The project aims to provide a lightweight and extensible environment for securit
 
 - Go 1.21 or newer (adjust according to the actual project requirements).
 - Git.
-- Network connectivity to authorized testing environments.
+- Network connectivity to test. (ofc)
 
 ### Compilación / Build
 
 Clone the repository:
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/0x5070/skidnet
 cd skidnet
 ```
 
@@ -97,32 +97,8 @@ GOOS=windows GOARCH=amd64 go build -o skidnet.exe .
 The following examples illustrate the documentation format. Actual flags and arguments depend on the options implemented by the current version of skidnet.
 
 ```text
-skidnet [OPTIONS] <TARGET>
+skidnet > results.log
 ```
-
-### Ejemplos / Examples
-
-Display available options:
-
-```bash
-./skidnet --help
-```
-
-Display version information (if supported):
-
-```bash
-./skidnet --version
-```
-
-Run a scan against an authorized laboratory host using the options documented by the application:
-
-```bash
-./skidnet <DOCUMENTED_OPTIONS> <LAB_TARGET>
-```
-
-**Note:** Replace the placeholders with the actual arguments supported by your installed version.
-
----
 
 ## Uso responsable / Responsible Use
 
@@ -179,14 +155,10 @@ Before submitting changes, please ensure that:
 
 ## License / Licencia
 
-**MIT License**
+**GPLv3**
 
-This project is distributed under the MIT License.
+This project is distributed under the GPLv3 License.
 
-Este proyecto se distribuye bajo los términos de la licencia MIT.
+Este proyecto se distribuye bajo los términos de la licencia GPLv3.
 
 See the [LICENSE](LICENSE) file for the complete license text.
-
----
-
-**skidnet — Network Discovery & Security Auditing**
