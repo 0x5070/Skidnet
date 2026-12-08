@@ -1,4 +1,4 @@
-# skidnet
+# Skidnet
 
 ### Network Scanning & Security Auditing Tool
 
