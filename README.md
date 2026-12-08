@@ -2,11 +2,11 @@
 
 ### Network Scanning & Security Auditing Tool
 
-**skidnet** is a network scanning and security auditing utility written in Go, designed to assist with network service discovery, port enumeration, and authentication security assessments.
+**Skidnet** is a network scanning and security auditing utility written in Go, designed to assist with network service discovery, port enumeration, and authentication security assessments.
 
 The project aims to provide a lightweight and extensible environment for security research, network administration, and penetration testing.
 
-**Project:** skidnet  
+**Project:** Skidnet  
 **Language:** Go  
 **Category:** Network Security / Security Auditing  
 **License:** GPLv3
