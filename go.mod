@@ -1,7 +1,7 @@
 module autopwn
 
-go 1.21
+go 1.26.0
 
-require golang.org/x/crypto v0.21.0
+require golang.org/x/crypto v0.61.0
 
-require golang.org/x/sys v0.18.0 // indirect
+require golang.org/x/sys v0.51.0 // indirect
