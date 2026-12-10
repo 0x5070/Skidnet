@@ -7,6 +7,7 @@ test
 postgres
 deploy
 demo
+redis
 0
 oracle
 support
