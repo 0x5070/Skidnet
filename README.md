@@ -39,9 +39,9 @@ The project aims to provide a lightweight and extensible environment for securit
 
 ### Requisitos / Requirements
 
-- Go 1.21 or newer (adjust according to the actual project requirements).
+- Go 1.26 or newer (adjust according to the actual project requirements).
 - Git.
-- Network connectivity to test. (ofc)
+- Network connectivity to test. (ofc bro 😭)
 
 ### Compilación / Build
 
